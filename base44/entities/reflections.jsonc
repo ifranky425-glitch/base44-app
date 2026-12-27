@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "name": "reflections",
+  "properties": {
+    "content": {
+      "type": "string"
+    },
+    "currentStageId": {
+      "type": "string"
+    },
+    "aiAnalysis": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "content",
+    "currentStageId"
+  ]
+}

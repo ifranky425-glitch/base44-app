@@ -42,6 +42,14 @@ export const AuthProvider = ({ children }) => {
   const logout = (shouldRedirect = true) => {
     setUser(null);
     setIsAuthenticated(false);
+    if (import.meta.env.DEV) {
+      // The SDK sends sign-out to the hosted Base44 endpoint, which does not
+      // serve this app. Clear the local session and stay in the app instead.
+      window.localStorage.removeItem('base44_access_token');
+      window.localStorage.removeItem('token');
+      if (shouldRedirect) window.location.href = '/login';
+      return;
+    }
     if (shouldRedirect) {
       base44.auth.logout();
     } else {

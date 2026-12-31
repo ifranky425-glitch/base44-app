@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@base44/sdk": "^0.8.52",
+    "@base44/sdk": "^0.8.75",
     "@hello-pangea/dnd": "^17.0.0",
     "@hookform/resolvers": "^5.9.1",
     "@radix-ui/react-accordion": "^1.2.12",
@@ -76,7 +76,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@base44/vite-plugin": "^1.0.44",
+    "@base44/vite-plugin": "^1.0.57",
     "@vitejs/plugin-react": "^4.7.0",
     "autoprefixer": "^10.6.1",
     "postcss": "^8.5.28",
